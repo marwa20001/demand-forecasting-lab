@@ -1,4 +1,6 @@
-# Demand Forecasting Lab
+# Demand Forecasting Lab: Time-Series Benchmarks
+
+[![tests](https://github.com/marwa20001/demand-forecasting-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/marwa20001/demand-forecasting-lab/actions/workflows/tests.yml)
 
 A small, tested forecasting framework that compares **simple baselines, exponential smoothing and machine-learning models** with a **rolling-origin backtest**, the evaluation method used in forecasting research, rather than a single train/test split.
 
