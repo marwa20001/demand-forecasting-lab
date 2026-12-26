@@ -31,6 +31,8 @@ Two public monthly series (downloaded on first run from Jason Brownlee's dataset
 * **airline**: international airline passengers, 1949 to 1960 (144 months), strong trend and growing seasonality.
 * **car_sales**: monthly car sales in Quebec, 1960 to 1968 (108 months), noisier seasonality.
 
+Both are classic, long-published teaching series: the airline series is Series G in Box and Jenkins, *Time Series Analysis: Forecasting and Control*, and the car sales series is listed in Rob Hyndman's Time Series Data Library (source: Abraham and Ledolter, *Statistical Methods for Forecasting*, 1983). The files are downloaded at run time and not committed here.
+
 ## Results
 
 **Airline passengers**
